@@ -1,0 +1,5 @@
+description = "Check why conversions are missing on an ad platform (read-only)"
+prompt = """
+Run the tracking-health skill, limited to the platform in these arguments if one is given: {{args}}
+Read-only: change nothing unless I ask for a specific change.
+"""
