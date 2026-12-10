@@ -1,6 +1,6 @@
 {
   "name": "roasaurus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Profit, attribution and ad performance of your webshop in Gemini CLI, with ad audits and change proposals for your approval.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
