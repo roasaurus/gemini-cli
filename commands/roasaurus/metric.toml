@@ -1,0 +1,8 @@
+description = "Evaluate one metric or formula for a period and segment"
+prompt = """
+Run the custom-metrics skill for this store. Arguments: {{args}}
+
+There may be no arguments.
+
+Read-only: change nothing.
+"""

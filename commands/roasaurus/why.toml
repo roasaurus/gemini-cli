@@ -1,0 +1,8 @@
+description = "Explain why a number moved"
+prompt = """
+Run the anomaly-explainer skill for this store. Arguments: {{args}}
+
+There may be no arguments.
+
+Read-only: change nothing.
+"""

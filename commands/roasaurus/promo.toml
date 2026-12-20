@@ -1,0 +1,8 @@
+description = "Plan a sale or discount on profit"
+prompt = """
+Run the promo-planner skill for this store. Arguments: {{args}}
+
+There may be no arguments.
+
+Read-only: change nothing.
+"""

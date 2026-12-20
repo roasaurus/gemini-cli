@@ -1,0 +1,8 @@
+description = "What changed in the ad accounts and sites, and what it did"
+prompt = """
+Run the change-history skill for this store. Arguments: {{args}}
+
+There may be no arguments.
+
+Read-only: change nothing.
+"""

@@ -1,9 +1,11 @@
 {
   "name": "roasaurus",
-  "version": "1.0.1",
-  "description": "Profit, attribution and ad performance of your webshop in Gemini CLI, with ad audits and change proposals for your approval.",
+  "version": "1.2.0",
+  "description": "Profit, attribution, ads, customers, products, search and tracking of your webshop in Gemini CLI: 22 skills and 22 commands, with change proposals for your approval.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
-    "roasaurus": { "httpUrl": "https://app.roasaurus.com/mcp" }
+    "roasaurus": {
+      "httpUrl": "https://app.roasaurus.com/mcp"
+    }
   }
 }
